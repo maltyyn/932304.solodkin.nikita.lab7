@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    background: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+button, input {
+    margin: 10px 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+#container {
+    position: relative;
+    height: calc(100vh - 60px);
+    overflow: hidden;
+}
+.figure {
+    position: absolute;
+    cursor: pointer;
+}
+.square {
+    background: #ff4444;
+    border: 1px solid black;
+}
+
+.circle {
+    background: #4444ff;
+    border: 1px solid black;
+    border-radius: 50%;
+}
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-bottom: 50px solid #44ff44;
+    filter: drop-shadow(0 0 1px black);
+}
+.selected {
+    opacity: 0.6;
+}
+.selected.square {
+     background-color: yellow;
+    }
+.selected.circle { 
+    background-color: yellow;
+}
+.selected.triangle { 
+    border-bottom-color: yellow;
+}
+
